@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /naxos-2027/
 
 Sitemap: https://kubachojnacki.com/sitemap.xml
